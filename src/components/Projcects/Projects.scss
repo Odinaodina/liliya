@@ -1,0 +1,30 @@
+.skil_inner {
+    display: flex;
+    flex-direction: column;
+}.sdvds {
+    display: grid;
+    /* 2 ta teng ustun */
+    grid-template-columns: repeat(2, 1fr); 
+    /* Ustunlar orasini 60px, qatorlar orasini 20px qilamiz */
+    gap: 20px 60px; 
+    /* Elementlar orasidagi bo'shliqni yo'qotish uchun: */
+    align-content: start;
+    height: auto;
+    padding: 10px;
+}
+
+.box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.box p {
+    text-transform: lowercase; /* Hammasini kichik harf qilish uchun */
+    margin: 0;
+}
+.skil {
+   margin-left: 300px;
+   margin-top: 100px;
+   font-size: 20px;
+}

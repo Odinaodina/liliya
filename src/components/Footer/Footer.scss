@@ -1,0 +1,51 @@
+.footer{
+    p{
+        font-size: 12px;
+    }
+    a{
+        color: white;
+    }
+    input{
+        padding-top: 15px;
+        padding-bottom: 15px;
+        padding-left: 15px;
+        padding-right: 170px;
+        border-radius: 10px;
+    }
+    .uttoncha{
+        position: absolute;
+        left: 1373px;
+        margin-top: 3px;
+    }
+    padding: 60px;
+    &_inner{
+        &_first{
+            display: flex;
+            justify-content: space-between;
+            &_sec{
+                display: flex;
+                gap: 70px;
+                &_text{
+                    font-size: 14px;
+                    color: #C0C0C0;
+                }
+            }
+        }
+        &_second{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-top: 37px;
+            border-top: 0.5px solid grey;
+            margin-top: 50px;
+        }
+        &_third{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-top: 57px;
+            padding-top: 57px;
+            border-top: 0.5px solid grey;
+        }
+    }
+}
